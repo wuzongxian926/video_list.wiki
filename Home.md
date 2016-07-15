@@ -1,1 +1,1 @@
-http://v2.freep.cn/3tb_1607151348258blh512293.jpg![支付宝扫码支持吧](http://v2.freep.cn/3tb_1607151348258blh512293.jpg)
+![支付宝扫码支持吧](http://v2.freep.cn/3tb_1607151348258blh512293.jpg)
