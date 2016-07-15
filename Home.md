@@ -1,5 +1,5 @@
 台湾综艺节目更新地址及发布
-# 全集列表[在线观看](https://github.com/wuzongxian926/video_list/blob/master/QJLB.MD)
+# [每日更新列表](https://github.com/wuzongxian926/video_list/blob/master/zy.md)
 
 ***
 
@@ -15,4 +15,4 @@
 ***
 #[更多节目](https://github.com/wuzongxian926/video_list/blob/master/QJLB.MD)
 
-# 超清视频下载[下载链接](https://github.com/wuzongxian926/video_list/blob/master/XIAZAI.MD)
+# [超清视频下载](https://github.com/wuzongxian926/video_list/blob/master/XIAZAI.MD)
